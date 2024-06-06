@@ -1,4 +1,4 @@
-import { isUndefined } from '../../TypeHelpers';
+import isUndefined from '../../TypeHelpers/isUndefined';
 import { Selector } from '../../Types';
 
 /**

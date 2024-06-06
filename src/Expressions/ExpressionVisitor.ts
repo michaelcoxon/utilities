@@ -1,5 +1,5 @@
-import { NotImplementedException } from '../Exceptions';
-import { isUndefinedOrNull } from '../TypeHelpers';
+import NotImplementedException from '../Exceptions/NotImplementedException';
+import isUndefinedOrNull from '../TypeHelpers/isUndefinedOrNull';
 import { BinaryExpression } from './BinaryExpression';
 import { ConstantExpression } from './ConstantExpression';
 import { Expression } from './Expression';

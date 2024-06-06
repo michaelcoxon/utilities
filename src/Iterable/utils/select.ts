@@ -1,4 +1,4 @@
-import { isUndefinedOrNull } from '../../TypeHelpers';
+import isUndefinedOrNull from '../../TypeHelpers/isUndefinedOrNull';
 import { Selector } from '../../Types';
 
 export default function* select<T, TOut>(iterable: Iterable<T>, selector?: Selector<T, TOut>): Iterable<TOut>

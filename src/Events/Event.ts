@@ -1,4 +1,4 @@
-﻿import { AlreadyDisposedException } from '../Exceptions';
+﻿import AlreadyDisposedException from '../Exceptions/AlreadyDisposedException';
 import ArgumentException from "../Exceptions/ArgumentException";
 import { IDisposable } from '../Types';
 import { IEvent, EventHandler } from './_types';

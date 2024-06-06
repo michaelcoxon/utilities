@@ -2,9 +2,9 @@
 import ArgumentNullException from '../Exceptions/ArgumentNullException';
 import ArgumentUndefinedException from '../Exceptions/ArgumentUndefinedException';
 import Exception from '../Exceptions/Exception';
+import format from '../Strings/format';
 import { ConstructorFor, Func1, Undefinable } from '../Types';
 import SR from '../i18n/en/assertions.strings.json';
-import { format } from '../Strings';
 
 /**
  * supported types

@@ -1,8 +1,8 @@
-import { StringBuilder } from '../IO';
 import { BinaryExpression } from './BinaryExpression';
 import { ConstantExpression } from './ConstantExpression';
 import { UnaryExpression } from './UnaryExpression';
 import ExpressionVisitor from './ExpressionVisitor';
+import StringBuilder from '../IO/StringBuilder';
 
 
 

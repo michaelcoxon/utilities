@@ -47,10 +47,11 @@ import ofType from './utils/IEnumerable/ofType';
 import asArray from './utils/asArray';
 import remove from './utils/Collection/remove';
 import copyTo from './utils/Collection/copyTo';
-import { InvalidOperationException, NotImplementedException } from '../Exceptions';
-import { where } from '../Arrays';
 import sum from './utils/IEnumerable/sum';
 import toArray from './utils/IEnumerable/toArray';
+import where from '../Arrays/utils/where';
+import InvalidOperationException from '../Exceptions/InvalidOperationException';
+import NotImplementedException from '../Exceptions/NotImplementedException';
 
 export class Enumerable
 {
@@ -570,6 +571,9 @@ export class ArrayEnumerable<T> implements IEnumerable<T>
         throw new NotImplementedException();
     }
     /**@inheritDoc */
+    
+
+
     where(predicate: Predicate<T>): IEnumerable<T>
     {
         return new ArrayEnumerable(where(this._array, predicate));

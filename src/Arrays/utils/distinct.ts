@@ -1,5 +1,5 @@
 import { Selector } from '../../Types';
-import { getHash } from '../../Utilities';
+import getHash from '../../Utilities/getHash';
 import where from './where';
 
 

@@ -1,5 +1,5 @@
-import { IndentedStringBuilder } from '../../IO';
-import { isNullOrEmpty } from '../../TypeHelpers';
+import IndentedStringBuilder from '../../IO/IndentedStringBuilder';
+import isNullOrEmpty from '../../TypeHelpers/isNullOrEmpty';
 import errorToLogMessage from '../../errorToLogMessage';
 
 /**

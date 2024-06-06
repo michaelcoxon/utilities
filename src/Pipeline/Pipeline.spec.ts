@@ -1,4 +1,4 @@
-import { ConsoleLogger } from '../Logging';
+import ConsoleLogger from '../Logging/ConsoleLogger';
 import Pipeline from './Pipeline';
 import { IContext } from './_types';
 

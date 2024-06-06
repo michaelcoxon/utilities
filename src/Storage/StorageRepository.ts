@@ -1,6 +1,6 @@
-import { empty } from '../Strings';
 import isUndefinedOrNull from '../TypeHelpers/isUndefinedOrNull';
 import { Undefinable } from '../Types';
+import empty from '../Utilities/empty';
 import { IStorageRepository } from './Storage.types';
 import createStorageKey from './utilities/createStorageKey';
 import read from './utilities/read';

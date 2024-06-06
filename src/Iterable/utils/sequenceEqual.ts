@@ -1,5 +1,5 @@
-import { NotSupportedException } from '../../Exceptions';
-import { isUndefinedOrNull } from '../../TypeHelpers';
+import NotSupportedException from '../../Exceptions/NotSupportedException';
+import isUndefinedOrNull from '../../TypeHelpers/isUndefinedOrNull';
 
 /**
  * Returns true if the sequence is equal

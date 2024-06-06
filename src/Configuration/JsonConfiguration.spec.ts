@@ -1,5 +1,5 @@
-import { empty } from '../Strings';
-import { JsonConfigurationBuilder } from './Json';
+import empty from '../Utilities/empty';
+import JsonConfigurationBuilder from './Json/JsonConfigurationBuilder';
 
 describe("JsonConfigurationBuilder.build", () =>
 {

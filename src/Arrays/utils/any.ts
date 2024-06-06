@@ -1,4 +1,4 @@
-import { isUndefinedOrNull } from '../../TypeHelpers';
+import isUndefinedOrNull from '../../TypeHelpers/isUndefinedOrNull';
 import { Predicate } from '../../Types';
 
 export default function any<T>(array: T[], predicate?: Predicate<T>): boolean

@@ -1,5 +1,5 @@
-import { KEY_WORD_SEPARATOR } from '../Strings/_consts';
-import { ConfigValue } from './Json';
+import { KEY_SEPARATOR } from '../Strings/_consts';
+import { ConfigValue } from './Json/Json.types';
 
 export interface IConfigurationSection
 {
@@ -20,5 +20,5 @@ export interface IConfigurationBuilder
 
 export function parseKey(key: string): string[]
 {
-    return key.split(KEY_WORD_SEPARATOR);
+    return key.split(KEY_SEPARATOR);
 }

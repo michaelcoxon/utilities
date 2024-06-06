@@ -1,7 +1,7 @@
-import { tryParse } from '../../Booleans';
-import { empty } from '../../Strings';
+import tryParse from '../../Booleans/tryParse';
 import trim from '../../Strings/trim';
 import isNullOrEmpty from '../../TypeHelpers/isNullOrEmpty';
+import empty from '../../Utilities/empty';
 
 const TEST_INTEGER_REGEX = /^\d+$/;
 const TEST_FLOAT_REGEX = /^\d+.\d+$/;

@@ -1,6 +1,7 @@
-import { NotImplementedException } from '../Exceptions';
-
-import { isBoolean, isNumber, isString } from '../TypeHelpers';
+import NotImplementedException from '../Exceptions/NotImplementedException';
+import isBoolean from '../TypeHelpers/isBoolean';
+import isNumber from '../TypeHelpers/isNumber';
+import isString from '../TypeHelpers/isString';
 import { ExpressionType } from './ExpressionType';
 import { AddInstruction, ConstantInstruction, Instruction, ValueType } from './Instruction';
 

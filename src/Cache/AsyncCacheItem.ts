@@ -1,7 +1,7 @@
 import { Awaitable } from '../Types';
 import { IAsyncCacheItem, IExpiryPolicyDelegate } from './_types';
 import isFunction from '../TypeHelpers/isFunction';
-import { Promises } from '..';
+import ensurePromise from '../Promises/ensurePromise';
 
 
 export default class AsyncCacheItem<T> implements IAsyncCacheItem
@@ -30,7 +30,7 @@ export default class AsyncCacheItem<T> implements IAsyncCacheItem
             {
                 try
                 {
-                    const value = await Promises.ensurePromise(this.#promiseOrValue);
+                    const value = await ensurePromise(this.#promiseOrValue);
                     if (this.#expiryPolicy(value))
                     {
                         reject();

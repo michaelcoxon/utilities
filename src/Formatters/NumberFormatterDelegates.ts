@@ -1,5 +1,6 @@
-import { format } from '../Strings';
+import { FORMAT_REGEX, empty } from '../Strings/_consts';
 import padLeft from '../Strings/padLeft';
+import isUndefinedOrNull from '../TypeHelpers/isUndefinedOrNull';
 import { INumberFormatterConfiguration } from './_types';
 
 
@@ -14,7 +15,23 @@ export default class NumberFormatterDelegates
 
     public formatCurrency(subject: number, precision: number = this.#config.currencyDecimalDigits): string
     {
-        return format(this.#config.currencyFormat, this.formatFixed(Math.abs(subject), precision), subject < 0 ? "-" : "");
+        //return format(this.#config.currencyFormat, this.formatFixed(Math.abs(subject), precision), subject < 0 ? "-" : "");
+
+        const args = [
+            this.formatFixed(Math.abs(subject), precision),
+            subject < 0 ? "-" : ""
+        ];
+
+        return this.#config.currencyFormat.replace(
+            FORMAT_REGEX, 
+            (match: string, index: string/*, format: string*/) =>
+        {
+            const arg = args[parseInt(index)];
+            return !isUndefinedOrNull(arg)
+                ? arg
+                : empty;
+        });
+
     }
 
     public formatInteger(subject: number, minDigits = 0): string

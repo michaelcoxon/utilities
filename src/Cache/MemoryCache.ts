@@ -3,7 +3,7 @@ import KeyAlreadyDefinedException from '../Exceptions/KeyAlreadyDefinedException
 import { IAsyncCacheItem, ICache, IExpiryPolicyDelegate } from './_types';
 import AsyncCacheItem from './AsyncCacheItem';
 import { Awaitable } from '../Types';
-import { isUndefinedOrNull } from '../TypeHelpers';
+import isUndefinedOrNull from '../TypeHelpers/isUndefinedOrNull';
 
 /**
  * Creates an in-memory cache. This cache will be forgotten on disposal.

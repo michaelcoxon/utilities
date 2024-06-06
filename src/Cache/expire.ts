@@ -1,4 +1,4 @@
-import { ArgumentNullException } from '../Exceptions';
+import ArgumentNullException from '../Exceptions/ArgumentNullException';
 import { IExpiryPolicyDelegate } from './_types';
 
 

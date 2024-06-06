@@ -1,4 +1,5 @@
-import { NotSupportedException, OutOfBoundsException } from '../Exceptions';
+import NotSupportedException from '../Exceptions/NotSupportedException';
+import OutOfBoundsException from '../Exceptions/OutOfBoundsException';
 import isUndefinedOrNull from '../TypeHelpers/isUndefinedOrNull';
 import { Undefinable } from '../Types';
 import EnumeratorBase from './EnumeratorBase';

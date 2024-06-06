@@ -1,4 +1,4 @@
-import { empty } from '../Strings';
+import empty from '../Utilities/empty';
 import IndentedStringBuilder from './IndentedStringBuilder';
 
 describe("IndentedStringBuilder.constructor", () =>

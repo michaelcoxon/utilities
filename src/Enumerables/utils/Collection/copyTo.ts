@@ -1,5 +1,4 @@
-import { ArgumentException } from '../../../Exceptions';
-
+import ArgumentException from '../../../Exceptions/ArgumentException';
 
 
     /**

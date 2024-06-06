@@ -1,4 +1,4 @@
-import { NotImplementedException } from '../../Exceptions';
+import NotImplementedException from '../../Exceptions/NotImplementedException';
 import isString from '../../TypeHelpers/isString';
 import isUndefinedOrNull from '../../TypeHelpers/isUndefinedOrNull';
 //import merge from '../../Utilities/merge';

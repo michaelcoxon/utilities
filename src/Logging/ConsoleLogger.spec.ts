@@ -1,5 +1,5 @@
 import { IConsole } from '../IConsole';
-import { noop } from '../Utilities';
+import noop from '../Utilities/noop';
 import ConsoleLogger from './ConsoleLogger';
 import { LogLevel } from './_types';
 

@@ -1,8 +1,8 @@
+import isUndefinedOrNull from '../../TypeHelpers/isUndefinedOrNull';
 import { BinaryExpression } from '../BinaryExpression';
 import { ConstantExpression } from '../ConstantExpression';
 import { Expression } from '../Expression';
 import { ExpressionType } from '../ExpressionType';
-import { isUndefinedOrNull } from '../../TypeHelpers';
 import getNodeTypeAsString from './getNodeTypeAsString';
 import strNotSet from './strNotSet';
 

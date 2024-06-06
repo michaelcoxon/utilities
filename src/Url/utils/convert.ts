@@ -1,5 +1,5 @@
 import isUndefinedOrNull from '../../TypeHelpers/isUndefinedOrNull';
-import { empty } from '../../Utilities';
+import empty from '../../Utilities/empty';
 import { QueryStringItem } from '../_types';
 
 export default function convert(name: string, value: unknown): QueryStringItem[]

@@ -1,8 +1,9 @@
 import { IDisposable, Undefinable } from '../Types';
 import { IEnumerable } from '../Enumerables/_types';
-import { IEvent, Event } from '../Events';
 import { INotifyPropertyChanged, INotifyComponentPropertyChangedEventArgs, INotifyPropertyChangedEventArgs } from '../INotifyPropertyChanged';
 import { Collection, Enumerable } from '../Enumerables';
+import { IEvent } from '../Events/_types';
+import Event from '../Events/Event';
 
 type Props = Undefinable<unknown>;
 
@@ -54,10 +55,10 @@ export default abstract class Component<TProps extends Props> implements ICompon
             this.#components = new Collection(this.#components.toArray());
             // subscribe to their changes
             for (const component of this.#components)
-            {                
+            {
                 component.propertyChanged.addHandler((s, e) =>
                 {
-                    this.#propertyChanged.invoke(this, {...e, instance: s as INotifyPropertyChanged });
+                    this.#propertyChanged.invoke(this, { ...e, instance: s as INotifyPropertyChanged });
                 });
                 component.init();
             }

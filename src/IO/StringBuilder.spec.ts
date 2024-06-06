@@ -1,5 +1,5 @@
-import StringBuilder from '../../src/IO/StringBuilder';
-import { empty } from '../../src/Strings';
+import empty from '../Utilities/empty';
+import StringBuilder from './StringBuilder';
 
 describe("StringBuilder.constructor", () =>
 {

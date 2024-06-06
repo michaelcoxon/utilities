@@ -1,5 +1,5 @@
 import InvalidOperationException from '../../Exceptions/InvalidOperationException';
-import { isUndefinedOrNull } from '../../TypeHelpers';
+import isUndefinedOrNull from '../../TypeHelpers/isUndefinedOrNull';
 import { Predicate } from '../../Types';
 import take from './take';
 import where from './where';

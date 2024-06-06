@@ -1,4 +1,5 @@
-import { ArgumentException } from '../../Exceptions';
+import ArgumentException from '../../Exceptions/ArgumentException';
+
 export default function* skip<T>(iterable: Iterable<T>, count: number): Iterable<T>
 {
     if (count < 0)
